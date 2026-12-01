@@ -1,5 +1,5 @@
 Content Analysis of the Russia–Ukraine War
-📌 Project Overview
+Project Overview
 This project performs qualitative content analysis on the Russia–Ukraine War using Natural Language Processing (NLP) techniques. The study analyzes social media content to identify dominant themes, sentiments, and discussion patterns.
 
 Objectives
